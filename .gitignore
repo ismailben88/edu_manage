@@ -1,0 +1,49 @@
+# Dependencies
+/vendor
+/node_modules
+
+# Environment
+.env
+.env.backup
+.env.production
+.env.*.local
+
+# Laravel cache & compiled files
+/bootstrap/cache/*.php
+/storage/*.key
+storage/app/public/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/testing/*
+storage/framework/views/*
+storage/logs/*
+
+# Build assets
+/public/build
+/public/hot
+/public/storage
+
+# IDE & editors
+.idea
+.vscode
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+
+# Testing
+/coverage
+.phpunit.result.cache
+.phpunit.cache
+
+# Composer
+composer.phar
+
+# NPM / Yarn
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
